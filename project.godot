@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="ProceduralWorm"
+run/main_scene="uid://cgn30g16n7q5m"
 config/features=PackedStringArray("4.5", "GL Compatibility")
 config/icon="res://icon.svg"
 
